@@ -1,10 +1,10 @@
 import random
 import time
-from bubble import sort_numbers_bubble
-from selection import sort_numbers_selection
-from insertion import sort_numbers_insertion
-from quick import sort_numbers_quick
-from heap import sort_numbers_heap
+from methods.bubble import sort_numbers_bubble
+from methods.selection import sort_numbers_selection
+from methods.insertion import sort_numbers_insertion
+from methods.quick import sort_numbers_quick
+from methods.heap import sort_numbers_heap
 
 def generate_numbers(n, a, b):
     values = []
