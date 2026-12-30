@@ -5,6 +5,7 @@ from methods.selection import sort_numbers_selection
 from methods.insertion import sort_numbers_insertion
 from methods.quick import sort_numbers_quick
 from methods.heap import sort_numbers_heap
+from methods.lambda_sort import sort_numbers_lambda
 
 def generate_numbers(n, a, b):
     values = []
@@ -64,3 +65,11 @@ ordered_heap = sort_numbers_heap(values.copy())
 end_time = time.perf_counter()
 heap_time = end_time - start_time
 print(f"time taken: {heap_time:.6f} seconds ({heap_time * 1000:.2f} ms)")
+
+# test lambda sort
+print("\n--- lambda sort ---")
+start_time = time.perf_counter()
+ordered_lambda = sort_numbers_lambda(values.copy())
+end_time = time.perf_counter()
+lambda_time = end_time - start_time
+print(f"time taken: {heap_time:.6f} seconds ({lambda_time * 1000:.2f} ms)")
